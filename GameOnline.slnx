@@ -1,0 +1,10 @@
+﻿<Solution>
+  <Project Path="Fusion.Unity.Editor.csproj" />
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="Fusion.Unity.csproj" />
+  <Project Path="Assembly-CSharp-Editor.csproj" />
+  <Project Path="URPWizard.csproj" />
+  <Project Path="Tests.PlayMode.csproj" />
+  <Project Path="Tests.csproj" />
+  <Project Path="Unity.Fusion.CodeGen.csproj" />
+</Solution>
